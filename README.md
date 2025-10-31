@@ -1,6 +1,4 @@
 # agri-fintech-
-agrifintech platform designed to help small and marginal farmers gain easy to acess to financial services such as credit,insurance,and market insights
-Perfect 👌 Here’s a complete, clear, and professional README.md for your Agri-Fintech Platform for Farmers — works great for GitHub too.
 
 
 ---
