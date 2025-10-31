@@ -1,0 +1,33 @@
+const mongoose = require("mongoose");
+
+// ✅ Define a MongoDB schema for crops
+const cropSchema = new mongoose.Schema({
+  name: String,
+  type: String,
+  quantity: Number
+});
+
+// ✅ Create a model (table) for crops
+const Crop = mongoose.model("Crop", cropSchema);
+
+// ✅ Route to add a new crop (POST request)
+app.post("/add-crop", express.json(), async (req, res) => {
+  try {
+    const { name, type, quantity } = req.body;
+    const newCrop = new Crop({ name, type, quantity });
+    await newCrop.save();
+    res.send("🌱 Crop added successfully!");
+  } catch (err) {
+    res.status(500).send("❌ Error adding crop: " + err.message);
+  }
+});
+
+// ✅ Route to get all crops (GET request)
+app.get("/crops", async (req, res) => {
+  try {
+    const crops = await Crop.find();
+    res.json(crops);
+  } catch (err) {
+    res.status(500).send("❌ Error fetching crops: " + err.message);
+  }
+});
