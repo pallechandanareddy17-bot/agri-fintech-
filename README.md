@@ -161,19 +161,3 @@ Mobile app version
 
 ---
 
-🧾 License
-
-This project is open-source under the MIT License.
-
-
----
-
-👩‍💻 Developed By
-
-Chiluka Pooja Reddy
-Agri-Fintech Hackathon Project — 2025
-
-
----
-
-Would you like me to make this as a file (README.md) so you can directly upload it to GitHub?
